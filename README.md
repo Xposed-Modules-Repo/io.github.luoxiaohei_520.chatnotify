@@ -1,0 +1,22 @@
+# 对话通知（ChatNotify）
+
+在 OriginOS 的系统界面上把第三方社交应用的通知统一改写为 OriginOS 对话样式（头像、通知图标、标题、正文），遵循 vivo 开发者文档标准规范。
+
+- 包名：`io.github.luoxiaohei_520.chatnotify`
+- 框架：LSPosed（libxposed API 101/102）
+- 作用域：`com.android.systemui`
+- 系统：OriginOS 6 / 7（Android 12+）
+
+## 安装
+
+1. 安装 APK；
+2. 在 LSPosed 中启用「对话通知」，作用域勾选「系统界面」；
+3. 重启系统界面或重启设备。
+
+## 下载
+
+请在 Releases 中下载最新 APK。
+
+## 说明
+
+本仓库仅用于 LSPosed 模块仓库分发，源码为私有仓库。
