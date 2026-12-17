@@ -1,6 +1,6 @@
 # 对话通知（ChatNotify）
 
-在 OriginOS 的系统界面上把第三方社交应用的通知统一改写为 OriginOS 对话样式（头像、通知图标、标题、正文），遵循 vivo 开发者文档标准规范。
+在OriginOS的系统界面上把第三方社交应用的通知统一改写为OriginOS对话样式（头像、通知图标、标题、正文），遵循vivo 开发者文档标准规范；另有扩展模块，可为用户提供丰富的功能扩展服务。
 
 - 包名：`io.github.luoxiaohei_520.chatnotify`
 - 框架：LSPosed（libxposed API 101/102）
